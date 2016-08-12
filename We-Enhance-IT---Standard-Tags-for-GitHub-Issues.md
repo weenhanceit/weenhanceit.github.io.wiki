@@ -1,0 +1,1 @@
+We Enhance IT uses the GitHub issues to collaboratively mange the development and support of applications
