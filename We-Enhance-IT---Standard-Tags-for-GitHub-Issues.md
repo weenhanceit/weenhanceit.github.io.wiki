@@ -11,3 +11,10 @@ An **Enhancement** issue is not generally assigned a responsible person, nor is 
 
 * **Task** This tag indicates that the issue describes a set of work that must be completed before a milestone may be considered complete.  Generally, a set of tasks must be completed in order to implement a **Specification**.  However, tasks may be required to investigate technology, set up production environment, get use cases from a customer or complete any kind of work required to complete the release.  
 A **Task** must always be assigned a responsible person and a milestone.
+
+* **Specification**  This tag indicates that the issue describe a set (or sub-set) of functionality that is associated with a planned release of an application.  
+Generally, **Specification** is not assigned a responsible person, as the functionality is usually implemented with a set of one or more tasks.  However, should the **Specification** be clearly implemented with a single task - the issue would be assigned a responsible person in lieu of creating an associated task.  
+A **Specification** is _always_ assigned a milestone
+
+* **Review**  This tag is a call for input from other team members and may be a request for help, a request to review a document, a request to review some code, etc.  
+A **Review** is not assigned a responsible person, but must be assigned a milestone.  These issues are not intended to be active for a very long period of time.  This kind of issue should be reviewed by other team members as quickly as possible, feedback provided and then closed.
