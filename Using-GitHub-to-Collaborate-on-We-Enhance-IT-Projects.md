@@ -5,11 +5,10 @@ Some key aspects of collaboration:
 Learn more [here](Using Git) on how We Enhance IT utilizes git to collaborate.  Key point is that the `main` always represents the latest released version of the application and there always is a `develop` branch which is the most up to date working copy of the application under development. 
 
 * **Use the issues section of the repository as a project management tool**  
-
-[Standard Issue Tags](We Enhance IT - Standard Tags for GitHub Issues)
+Each issue is a assigned a tag, then meaning of which is defined [here](We Enhance IT - Standard Tags for GitHub Issues). By filtering issues by tag and milestone - collaborators can review tasks, functionality, items requiring review or problems.
 
 * **Milestones are Release Versions**  
-The issues portion 
+Key miles
 
 * All the proposed and agreed upon rules for collaboration are documented in this wiki
 * All contributors are encouraged to expand on the collaboration rules
