@@ -2,10 +2,9 @@ At **We Enhance IT**, each application or project is associated with a single Gi
 
 Some key aspects of collaboration:
 * **Use git to manage code and documents**  
-
+Learn more [here](Using Git) on how We Enhance IT utilizes git to collaborate.  Key point is that the `main` always represents the latest released version of the application and there always is a `develop` branch which is the most up to date working copy of the application under development. 
 
 [Standard Issue Tags](We Enhance IT - Standard Tags for GitHub Issues)
-
 
 
 This section of the wiki describes how we collaborate on this project:
