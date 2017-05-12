@@ -1,4 +1,4 @@
-Most of this documentation is a simplification of [SMACSS](https://smacss.com/book/categorizing).
+Most of this page is a simplification of [SMACSS](https://smacss.com/book/categorizing).
 
 ## Overall
 * We use [SASS](http://sass-lang.com/)
