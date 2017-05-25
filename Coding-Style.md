@@ -53,6 +53,8 @@ You need to install Rubocop for the above:
 ```
 gem install rubocop
 ```
+ Becuase Rubocop is a gem, you'll also need to first install Ruby on your development platform,
+AKA the computer and operating system that runs Atom.
 
 ## Javascript
 TBD
