@@ -58,4 +58,4 @@ gem install rubocop
 TBD
 
 ## CSS
-CSS is described elsewhere in this wiki.
+CSS is described [elsewhere in this wiki](https://github.com/weenhanceit/weenhanceit.github.io/wiki/CSS-Guidelines-and-Advice).
