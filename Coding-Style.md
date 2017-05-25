@@ -45,7 +45,7 @@ Put the above in `.rubyocop.yml` in the root directory of the project.
 In Atom, you need to install the following packages:
 
 * linter-rubocop
-* rubocop-autocorrect
+* rubocop-auto-correct
 * Others?
 
 You need to install Rubocop for the above:
