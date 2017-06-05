@@ -48,6 +48,8 @@ In Atom, you need to install the following packages:
 * rubocop-auto-correct
 * Others?
 
+The above will install `linter`, `linter-ui-default`, and others. You will be prompted to confirm the install of the dependencies.
+
 You need to install Rubocop for the above:
 
 ```
