@@ -15,21 +15,26 @@ This is a cheat-sheet for dates and times Rails.
 * You need to be careful how you get the current date or time. Only certain ways use the Rails application time zone. The first two articles above have good summaries of this topic
 * You need to be careful if you parse times, for the same reason as above
 * You will need a preferred time zone for each user. In `app/controllers/application_controller.rb`, do this:
-```
-def user_time_zone
-  current_user.time_zone
-end
-```
-    `User#time_zone` returns a Rails `ActiveSupport::TimeZone` object. More on it later.
+
+    ```
+    def user_time_zone
+      current_user.time_zone
+    end
+    ```
+
+  `User#time_zone` returns a Rails `ActiveSupport::TimeZone` object. More on it later.
+
 * Make sure that all controllers are using the user's time zone:
-```
 around_action :use_user_time_zone, if: :current_user
 
-def use_user_time_zone(&block)
-  Time.use_zone(user_time_zone, &block)
-end
-```
-    The `around_action` executes the controllers in a block, so the time zone gets unset after your action completes. It's possible to confuse Rails (apparently) if you just do a `before_action`.
+    ```
+    def use_user_time_zone(&block)
+      Time.use_zone(user_time_zone, &block)
+    end
+    ```
+
+  The `around_action` executes the controllers in a block, so the time zone gets unset after your action completes. It's possible to confuse Rails (apparently) if you just do a `before_action`.
+
 * In testing, you should use a time zone that is neither the server's time zone, nor the time zone of the client where you're testing from. You're more likely to uncover problems where the time zone is not getting set correctly, if the tests run in a time zone that's different from your workstation and your server. I like to use Samoa's time zone, as it's one I'm not likely to ever actually be in. However, it can sometimes require extra thinking.
 
 ## Testing Time Zones
