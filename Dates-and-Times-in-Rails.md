@@ -36,7 +36,9 @@ This is a cheat-sheet for dates and times Rails.
 
   The `around_action` executes the controllers in a block, so the time zone gets unset after your action completes. It's possible to confuse Rails (apparently) if you just do a `before_action`.
 
-* In testing, you should use a time zone that is neither the server's time zone, nor the time zone of the client where you're testing from. You're more likely to uncover problems where the time zone is not getting set correctly, if the tests run in a time zone that's different from your workstation and your server. I like to use Samoa's time zone, as it's one I'm not likely to ever actually be in. However, it can sometimes require extra thinking.
+* In testing, you should use a time zone that is neither the server's time zone, nor the time zone of the client where you're testing from. You're more likely to uncover problems where the time zone is not getting set correctly, if the tests run in a time zone that's different from your workstation and your server. I like to use Samoa's time zone, as it's one I'm not likely to ever actually be in.
+
+This approach requires extra thinking in setting up and checking the test data, but that's sort of the point.
 
 ## Testing Time Zones
 * For unit tests that will be testing time-related functionality, do this:
