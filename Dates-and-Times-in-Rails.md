@@ -25,9 +25,10 @@ This is a cheat-sheet for dates and times Rails.
   `User#time_zone` returns a Rails `ActiveSupport::TimeZone` object. More on it later.
 
 * Make sure that all controllers are using the user's time zone:
-around_action :use_user_time_zone, if: :current_user
 
     ```
+    around_action :use_user_time_zone, if: :current_user
+
     def use_user_time_zone(&block)
       Time.use_zone(user_time_zone, &block)
     end
