@@ -17,7 +17,7 @@ We follow the Rails standard for unit testing, using the MiniTest library that c
 ### Acceptance Testing
 I'm using "acceptance testing" to mean a test from the perspective of the end user. Typically, that means it's expressed as actions on the user interface and the results of those actions, (often, but not always) expressed as those results visible to an end user.
 
-We see Rails integration testing as where we do acceptance testing.
+We see Rails 5.1 system testing as where we do acceptance testing.
 
 Some links:
 
